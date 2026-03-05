@@ -2,8 +2,7 @@ header {
     display: flex;
     justify-content: space-between;
     padding: 20px;
-
-    box-shadow: 0px 5px 40px 0px black;
+    box-shadow: 0px 5px 40px black;
 }
 
 header > nav > a {
@@ -11,9 +10,65 @@ header > nav > a {
     margin: 0px 10px;
 }
 
-footer{
-    background-color: grey;
+/* Main Layout */
+main {
+    display: flex;
+}
+
+/* Sidebar */
+main > aside {
+    width: 250px;
+    height: 100vh;
+    background-color: darkred;
+    padding: 20px;
+}
+
+/* Sidebar Links */
+main > aside > nav > a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* Content Section */
+main > section {
+    padding: 20px;
+    width: 100%;
+}
+
+/* Rectangle Container */
+.box-container {
+    display: flex;
+    gap: 1px;
+}
+
+/* Rectangles */
+.box {
+    flex: 1;
+    height: 50px;
+    background-color: aquamarine;
+
+}
+
+
+main > section p {
+    margin-top: 20px;
+}
+
+main >section >div >div{
+    border: 1px solid red;
+    background-image: url("../assetes/css1.png");
+    background-repeat: no-repeat;
+    background-size:cover;
+
+}
+
+/* Footer */
+footer {
+    color: white;
+    background-color: black;
     text-align: center;
-
-
+    padding: 15px;
 }
